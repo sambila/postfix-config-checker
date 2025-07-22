@@ -5,6 +5,33 @@ Alle wichtigen Änderungen an diesem Projekt werden in dieser Datei dokumentiert
 Das Format basiert auf [Keep a Changelog](https://keepachangelog.com/de/1.0.0/),
 und dieses Projekt folgt [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.1.0] - 2025-07-22
+
+### Hinzugefügt
+- **Umfassender Voraussetzungs-Check**: Prüfung aller notwendigen Tools und Bedingungen vor der Hauptanalyse
+- **Automatische Fix-Vorschläge**: Konkrete Befehle zur Behebung gefundener Probleme mit 🔧-Symbol
+- **Intelligente Fehlerbehandlung**: Unterscheidung zwischen kritischen Fehlern und Warnungen
+- **Interaktive Bestätigung**: Nutzer kann entscheiden, ob trotz Problemen fortgefahren werden soll
+- **Distributionsspezifische Hilfen**: Installationsbefehle für Ubuntu/Debian, CentOS/RHEL, Fedora
+- **Robuste Tool-Prüfung**: Überprüfung von postfix, postconf, systemctl, dig, mail
+- **Erweiterte Empfehlungen**: Finale Zusammenfassung mit nächsten Schritten und Log-Monitoring
+
+### Verbessert
+- **Bessere Benutzerführung**: Schritt-für-Schritt durch potentielle Probleme
+- **Ausfallsicherheit**: Skript funktioniert auch bei fehlenden optionalen Tools
+- **Professionelle Ausgabe**: Strukturierte Abschnitte mit klarer Priorisierung
+- **Praktische Hilfen**: Direkte Copy-Paste-Befehle für alle Fixes
+
+### Geändert
+- **Vorzeitige Validierung**: Systemchecks vor Domain-Eingabe
+- **Intelligente Fortsetzung**: Möglichkeit trotz Problemen fortzufahren
+- **Erweiterte Syntax-Prüfung**: Bessere Behandlung von postfix-Check-Ausgaben
+
+### Technische Verbesserungen
+- **Fehler-Tracking**: Zählung von Issues und Warnings
+- **Bedingte Ausführung**: Funktionen werden nur bei verfügbaren Tools ausgeführt
+- **Sicherere Skriptausführung**: Bessere Behandlung fehlender Abhängigkeiten
+
 ## [2.0.0] - 2025-07-22
 
 ### Hinzugefügt
